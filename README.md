@@ -23,7 +23,7 @@
 
 ### [TerraDexx](https://github.com/DanBai10/TerraDexx) · [Open the website](https://terradexx.pages.dev)
 
-An interactive animal encyclopedia for all ages. Spin a 3D Earth, tap a country or a sea, and meet the animals that live there. Rub away the pixels to reveal real photos, collect them in your Dex, and ask an AI red panda guide.
+An interactive species encyclopedia for all ages. Spin a 3D Earth, tap a country or a sea, and meet the animals that live there. Rub away the pixels to reveal real photos, collect them in your Dex, and ask an AI red panda guide.
 
 **Technologies:**<br>
 <img src="https://img.shields.io/badge/JavaScript-1C2733?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/React-1C2733?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-1C2733?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"> <img src="https://img.shields.io/badge/Three.js-1C2733?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js"> <img src="https://img.shields.io/badge/DeepSeek-1C2733?style=flat-square&logo=deepseek&logoColor=6C86FF" alt="DeepSeek">
