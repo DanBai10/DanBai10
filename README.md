@@ -45,11 +45,11 @@ A system that watches a GitHub repository and tests every new commit. When a tes
 
 ---
 
-<a href="https://github.com/DanBai10/UCSIGPT"><img src="images/ucsigpt-side.webp" width="420" align="left" alt="UCSIGPT"></a>
+<img src="images/ucsigpt-side.webp" width="420" align="left" alt="UCSIGPT">
 
-### [UCSIGPT](https://github.com/DanBai10/UCSIGPT)
+### UCSIGPT
 
-An offline AI assistant for a university. Students and staff ask questions in a chat, and it finds the answers in the university's own documents. It also has logins for four roles and charts that show which students may need help.
+An offline AI assistant for a university. Students and staff ask questions in a chat, and it finds the answers in the university's own documents. It also has logins for four roles and charts that show which students may need help. Team project at UCSI University. The source code is private.
 
 **Technologies:**<br>
 <img src="https://img.shields.io/badge/Python-1C2733?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/Flask-1C2733?style=flat-square&logo=flask&logoColor=3BABC3" alt="Flask"> <img src="https://img.shields.io/badge/Streamlit-1C2733?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"> <img src="https://img.shields.io/badge/MySQL-1C2733?style=flat-square&logo=mysql&logoColor=5F9FC4" alt="MySQL"> <img src="https://img.shields.io/badge/FAISS-1C2733?style=flat-square&logo=meta&logoColor=2B8CFF" alt="FAISS"> <img src="https://img.shields.io/badge/LM%20Studio-1C2733?style=flat-square&logo=lmstudio&logoColor=8D9BFF" alt="LM Studio">
